@@ -72,7 +72,7 @@ def run(output=DEFAULT_OUTPUT, tie_tolerance=1e-12):
     np.savez_compressed(output / "task2_arrays.npz", **result)
     fig, ax = plt.subplots()
     ax.plot(np.arange(len(histories)), result["values"][:, s], marker="o", color="#2A9D8F")
-    ax.set(xlabel="Policy round j (initial policy: j = 0)", ylabel=r"$v^{\pi_j}(40)$")
+    ax.set(xlabel="Policy round j (initial policy: j = 0)", ylabel=r"$v_{\pi_j}(40)$")
     ax.set_xticks(np.arange(len(histories)))
     save_figure(fig, output, "policy_iteration")
     caption = (f"Figure 2. Known-law evaluation of successive policies, starting with A everywhere. "

@@ -217,7 +217,7 @@ def run(output=DEFAULT_OUTPUT, episodes=DEFAULT_EPISODES, test_episodes=10_000,
                 marker="o", ms=4, lw=1.5, label=label, color=color)
     ax.axhline(0, color="grey", lw=0.6)
     ax.set(xscale="log", xlabel="Training episodes n (log scale)",
-           ylabel=r"$v^*(40)-v^{\pi_n}(40)$")
+           ylabel=r"$v^*(40)-v_{\pi_n}(40)$")
     ax.legend(frameon=False, fontsize=9)
     save_figure(fig, output, "exploration_sensitivity")
     choices = "; ".join(
